@@ -63,4 +63,7 @@ Makefile             test、demo 和 run 快捷命令
 
 - [HTTP 接口](docs/API.md)与[HTTP 示例请求](examples/actions.http)
 - [端到端演示](docs/SCENARIO.md)
+- [同排四屏整卡换语与更正切换](docs/ROW_SCENARIO.md)：`fixtures/row_scenario.json` 由
+  `tools/build_row_scenario.py` 生成，用
+  `python3 -m service --db state/row.sqlite3 demo --scenario fixtures/row_scenario.json` 回放
 - [备份与恢复](docs/OPERATIONS.md)

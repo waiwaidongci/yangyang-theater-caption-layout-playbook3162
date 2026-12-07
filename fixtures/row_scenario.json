@@ -1,0 +1,1536 @@
+[
+  {
+    "action": "open-evidence-shelf",
+    "data": {
+      "shelf": "row-a-shelf",
+      "clock": 10
+    },
+    "expect": {
+      "clock": 10
+    }
+  },
+  {
+    "action": "register-audience",
+    "data": {
+      "shelf": "row-a-shelf",
+      "actor": "lead-reader",
+      "expected_epoch": 0,
+      "expires": 80,
+      "role": "editor",
+      "channels": [
+        "audience-help"
+      ],
+      "scopes": [
+        "published"
+      ],
+      "sponsor": "none"
+    },
+    "expect": {
+      "epoch": 1
+    }
+  },
+  {
+    "action": "stage-caption-guide-layouts",
+    "data": {
+      "shelf": "row-a-shelf",
+      "edition": "row-baseline",
+      "expected_generation": 0,
+      "rows": [
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "zh-1-open",
+          "record": {
+            "heading": "seat-row-a1-zh-cn-open",
+            "quotation": "按遥控器的字幕键。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a1",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "open",
+            "instruction": "按遥控器的字幕键。",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "zh-1-select",
+          "record": {
+            "heading": "seat-row-a1-zh-cn-select",
+            "quotation": "用方向键选语言。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a1",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "select",
+            "instruction": "用方向键选语言。",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "zh-1-confirm",
+          "record": {
+            "heading": "seat-row-a1-zh-cn-confirm",
+            "quotation": "按中间确认键保存。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a1",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "confirm",
+            "instruction": "按中间确认键保存。",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "zh-2-open",
+          "record": {
+            "heading": "seat-row-a2-zh-cn-open",
+            "quotation": "按遥控器的字幕键。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a2",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "open",
+            "instruction": "按遥控器的字幕键。",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "zh-2-select",
+          "record": {
+            "heading": "seat-row-a2-zh-cn-select",
+            "quotation": "用方向键选语言。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a2",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "select",
+            "instruction": "用方向键选语言。",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "zh-2-confirm",
+          "record": {
+            "heading": "seat-row-a2-zh-cn-confirm",
+            "quotation": "按中间确认键保存。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a2",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "confirm",
+            "instruction": "按中间确认键保存。",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "zh-3-open",
+          "record": {
+            "heading": "seat-row-a3-zh-cn-open",
+            "quotation": "按遥控器的字幕键。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a3",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "open",
+            "instruction": "按遥控器的字幕键。",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "zh-3-select",
+          "record": {
+            "heading": "seat-row-a3-zh-cn-select",
+            "quotation": "用方向键选语言。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a3",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "select",
+            "instruction": "用方向键选语言。",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "zh-4-open",
+          "record": {
+            "heading": "seat-row-a4-zh-cn-open",
+            "quotation": "按遥控器的字幕键。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a4",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "open",
+            "instruction": "按遥控器的字幕键。",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "zh-4-select",
+          "record": {
+            "heading": "seat-row-a4-zh-cn-select",
+            "quotation": "用方向键选语言。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a4",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "select",
+            "instruction": "用方向键选语言。",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "zh-4-confirm",
+          "record": {
+            "heading": "seat-row-a4-zh-cn-confirm",
+            "quotation": "按中间确认键保存。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a4",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "confirm",
+            "instruction": "按中间确认键保存。",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "en-1-open",
+          "record": {
+            "heading": "seat-row-a1-en-open",
+            "quotation": "Press the subtitle key on the remote.",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a1",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "en",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "open",
+            "instruction": "Press the subtitle key on the remote.",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "en-1-select",
+          "record": {
+            "heading": "seat-row-a1-en-select",
+            "quotation": "Choose a language with the direction pad.",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a1",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "en",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "select",
+            "instruction": "Choose a language with the direction pad.",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "en-1-confirm",
+          "record": {
+            "heading": "seat-row-a1-en-confirm",
+            "quotation": "Save with the centre confirm key.",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a1",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "en",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "confirm",
+            "instruction": "Save with the centre confirm key.",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "en-2-open",
+          "record": {
+            "heading": "seat-row-a2-en-open",
+            "quotation": "Press the subtitle key on the remote.",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a2",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "en",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "open",
+            "instruction": "Press the subtitle key on the remote.",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "en-2-select",
+          "record": {
+            "heading": "seat-row-a2-en-select",
+            "quotation": "Choose a language with the direction pad.",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a2",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "en",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "select",
+            "instruction": "Choose a language with the direction pad.",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "en-2-confirm",
+          "record": {
+            "heading": "seat-row-a2-en-confirm",
+            "quotation": "Save with the centre confirm key.",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a2",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "en",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "confirm",
+            "instruction": "Save with the centre confirm key.",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "en-3-open",
+          "record": {
+            "heading": "seat-row-a3-en-open",
+            "quotation": "Press the subtitle key on the remote.",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a3",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "en",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "open",
+            "instruction": "Press the subtitle key on the remote.",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "en-3-select",
+          "record": {
+            "heading": "seat-row-a3-en-select",
+            "quotation": "Choose a language with the direction pad.",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a3",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "en",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "select",
+            "instruction": "Choose a language with the direction pad.",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "en-3-confirm",
+          "record": {
+            "heading": "seat-row-a3-en-confirm",
+            "quotation": "Save with the centre confirm key.",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a3",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "en",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "confirm",
+            "instruction": "Save with the centre confirm key.",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "en-4-open",
+          "record": {
+            "heading": "seat-row-a4-en-open",
+            "quotation": "Press the subtitle key on the remote.",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a4",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "en",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "open",
+            "instruction": "Press the subtitle key on the remote.",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "en-4-select",
+          "record": {
+            "heading": "seat-row-a4-en-select",
+            "quotation": "Choose a language with the direction pad.",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a4",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "en",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "select",
+            "instruction": "Choose a language with the direction pad.",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "en-4-confirm",
+          "record": {
+            "heading": "seat-row-a4-en-confirm",
+            "quotation": "Save with the centre confirm key.",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a4",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "en",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "confirm",
+            "instruction": "Save with the centre confirm key.",
+            "track": "evening-guide"
+          }
+        }
+      ]
+    },
+    "expect": {
+      "accepted": 23,
+      "rejected": []
+    }
+  },
+  {
+    "action": "publish-caption-guide-layouts",
+    "data": {
+      "shelf": "row-a-shelf",
+      "edition": "row-baseline",
+      "expected_generation": 0
+    },
+    "expect": {
+      "generation": 1
+    }
+  },
+  {
+    "action": "find-caption-control-playbook",
+    "data": {
+      "shelf": "row-a-shelf",
+      "actor": "lead-reader",
+      "channel": "audience-help",
+      "query": {
+        "words": "字幕 语言 遥控器",
+        "venue": "dawn-studio",
+        "screen": "seat-row-a1",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "languages": [
+          "en"
+        ],
+        "firmware": 26
+      }
+    },
+    "expect": {
+      "decision": {
+        "state": "self_service_path",
+        "issuable": true,
+        "locale": "zh-cn",
+        "track": "evening-guide",
+        "fallback": false,
+        "instructions": [
+          {
+            "step": "open",
+            "instruction": "按遥控器的字幕键。"
+          },
+          {
+            "step": "select",
+            "instruction": "用方向键选语言。"
+          },
+          {
+            "step": "confirm",
+            "instruction": "按中间确认键保存。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "action": "find-caption-control-playbook",
+    "data": {
+      "shelf": "row-a-shelf",
+      "actor": "lead-reader",
+      "channel": "audience-help",
+      "query": {
+        "words": "字幕 语言 遥控器",
+        "venue": "dawn-studio",
+        "screen": "seat-row-a2",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "languages": [
+          "en"
+        ],
+        "firmware": 26
+      }
+    },
+    "expect": {
+      "decision": {
+        "state": "self_service_path",
+        "issuable": true,
+        "locale": "zh-cn",
+        "track": "evening-guide",
+        "fallback": false,
+        "instructions": [
+          {
+            "step": "open",
+            "instruction": "按遥控器的字幕键。"
+          },
+          {
+            "step": "select",
+            "instruction": "用方向键选语言。"
+          },
+          {
+            "step": "confirm",
+            "instruction": "按中间确认键保存。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "action": "find-caption-control-playbook",
+    "data": {
+      "shelf": "row-a-shelf",
+      "actor": "lead-reader",
+      "channel": "audience-help",
+      "query": {
+        "words": "字幕 语言 遥控器",
+        "venue": "dawn-studio",
+        "screen": "seat-row-a3",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "languages": [
+          "en"
+        ],
+        "firmware": 26
+      }
+    },
+    "expect": {
+      "decision": {
+        "state": "self_service_path",
+        "issuable": true,
+        "locale": "en",
+        "track": "evening-guide",
+        "fallback": true,
+        "instructions": [
+          {
+            "step": "open",
+            "instruction": "Press the subtitle key on the remote."
+          },
+          {
+            "step": "select",
+            "instruction": "Choose a language with the direction pad."
+          },
+          {
+            "step": "confirm",
+            "instruction": "Save with the centre confirm key."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "action": "find-caption-control-playbook",
+    "data": {
+      "shelf": "row-a-shelf",
+      "actor": "lead-reader",
+      "channel": "audience-help",
+      "query": {
+        "words": "字幕 语言 遥控器",
+        "venue": "dawn-studio",
+        "screen": "seat-row-a4",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "languages": [
+          "en"
+        ],
+        "firmware": 26
+      }
+    },
+    "expect": {
+      "decision": {
+        "state": "self_service_path",
+        "issuable": true,
+        "locale": "zh-cn",
+        "track": "evening-guide",
+        "fallback": false,
+        "instructions": [
+          {
+            "step": "open",
+            "instruction": "按遥控器的字幕键。"
+          },
+          {
+            "step": "select",
+            "instruction": "用方向键选语言。"
+          },
+          {
+            "step": "confirm",
+            "instruction": "按中间确认键保存。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "action": "open-caption-layout-file",
+    "data": {
+      "shelf": "row-a-shelf",
+      "actor": "lead-reader",
+      "channel": "audience-help",
+      "query": {
+        "words": "字幕 语言 遥控器",
+        "venue": "dawn-studio",
+        "screen": "seat-row-a3",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "languages": [
+          "en"
+        ],
+        "firmware": 26
+      },
+      "file": "row-a-question"
+    },
+    "expect": {
+      "turn": 1,
+      "decision": {
+        "state": "self_service_path",
+        "issuable": true,
+        "locale": "en",
+        "track": "evening-guide",
+        "fallback": true,
+        "instructions": [
+          {
+            "step": "open",
+            "instruction": "Press the subtitle key on the remote."
+          },
+          {
+            "step": "select",
+            "instruction": "Choose a language with the direction pad."
+          },
+          {
+            "step": "confirm",
+            "instruction": "Save with the centre confirm key."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "action": "prepare-evidence-copy",
+    "data": {
+      "file": "row-a-question",
+      "actor": "lead-reader",
+      "copy": "row-a-receipt",
+      "turn": 1
+    },
+    "expect": {
+      "status": "pending"
+    }
+  },
+  {
+    "action": "issue-evidence-copy",
+    "data": {
+      "file": "row-a-question",
+      "actor": "lead-reader",
+      "copy": "row-a-receipt"
+    },
+    "expect": {
+      "status": "issued"
+    }
+  },
+  {
+    "action": "stage-caption-guide-layouts",
+    "data": {
+      "shelf": "row-a-shelf",
+      "edition": "correction-jia",
+      "expected_generation": 1,
+      "rows": [
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "zh-1-confirm",
+          "record": {
+            "heading": "seat-row-a1-zh-cn-confirm",
+            "quotation": "使用屏幕侧键确认语言。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a1",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "confirm",
+            "instruction": "使用屏幕侧键确认语言。",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "zh-2-confirm",
+          "record": {
+            "heading": "seat-row-a2-zh-cn-confirm",
+            "quotation": "使用屏幕侧键确认语言。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a2",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "confirm",
+            "instruction": "使用屏幕侧键确认语言。",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "zh-3-confirm",
+          "record": {
+            "heading": "seat-row-a3-zh-cn-confirm",
+            "quotation": "使用屏幕侧键确认语言。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a3",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "confirm",
+            "instruction": "使用屏幕侧键确认语言。",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "zh-4-confirm",
+          "record": {
+            "heading": "seat-row-a4-zh-cn-confirm",
+            "quotation": "使用屏幕侧键确认语言。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a4",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "confirm",
+            "instruction": "使用屏幕侧键确认语言。",
+            "track": "evening-guide"
+          }
+        }
+      ]
+    },
+    "expect": {
+      "accepted": 4,
+      "rejected": []
+    }
+  },
+  {
+    "action": "stage-caption-guide-layouts",
+    "data": {
+      "shelf": "row-a-shelf",
+      "edition": "correction-yi",
+      "expected_generation": 1,
+      "rows": [
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "zh-3-confirm",
+          "record": {
+            "heading": "seat-row-a3-zh-cn-confirm",
+            "quotation": "按中间确认键保存。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-a3",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "confirm",
+            "instruction": "按中间确认键保存。",
+            "track": "evening-guide"
+          }
+        }
+      ]
+    },
+    "expect": {
+      "accepted": 1,
+      "rejected": []
+    }
+  },
+  {
+    "action": "find-caption-control-playbook",
+    "data": {
+      "shelf": "row-a-shelf",
+      "actor": "lead-reader",
+      "channel": "audience-help",
+      "query": {
+        "words": "字幕 语言 遥控器",
+        "venue": "dawn-studio",
+        "screen": "seat-row-a1",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "languages": [
+          "en"
+        ],
+        "firmware": 26
+      }
+    },
+    "expect": {
+      "decision": {
+        "state": "self_service_path",
+        "issuable": true,
+        "locale": "zh-cn",
+        "track": "evening-guide",
+        "fallback": false,
+        "instructions": [
+          {
+            "step": "open",
+            "instruction": "按遥控器的字幕键。"
+          },
+          {
+            "step": "select",
+            "instruction": "用方向键选语言。"
+          },
+          {
+            "step": "confirm",
+            "instruction": "按中间确认键保存。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "action": "issue-evidence-copy",
+    "data": {
+      "file": "row-a-question",
+      "actor": "lead-reader",
+      "copy": "row-a-receipt"
+    },
+    "expect": {
+      "status": "issued"
+    }
+  },
+  {
+    "action": "publish-caption-guide-layouts",
+    "data": {
+      "shelf": "row-a-shelf",
+      "edition": "correction-jia",
+      "expected_generation": 1
+    },
+    "expect": {
+      "generation": 2
+    }
+  },
+  {
+    "action": "find-caption-control-playbook",
+    "data": {
+      "shelf": "row-a-shelf",
+      "actor": "lead-reader",
+      "channel": "audience-help",
+      "query": {
+        "words": "字幕 语言 遥控器",
+        "venue": "dawn-studio",
+        "screen": "seat-row-a1",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "languages": [
+          "en"
+        ],
+        "firmware": 26
+      }
+    },
+    "expect": {
+      "decision": {
+        "state": "self_service_path",
+        "issuable": true,
+        "locale": "zh-cn",
+        "track": "evening-guide",
+        "fallback": false,
+        "instructions": [
+          {
+            "step": "open",
+            "instruction": "按遥控器的字幕键。"
+          },
+          {
+            "step": "select",
+            "instruction": "用方向键选语言。"
+          },
+          {
+            "step": "confirm",
+            "instruction": "使用屏幕侧键确认语言。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "action": "find-caption-control-playbook",
+    "data": {
+      "shelf": "row-a-shelf",
+      "actor": "lead-reader",
+      "channel": "audience-help",
+      "query": {
+        "words": "字幕 语言 遥控器",
+        "venue": "dawn-studio",
+        "screen": "seat-row-a2",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "languages": [
+          "en"
+        ],
+        "firmware": 26
+      }
+    },
+    "expect": {
+      "decision": {
+        "state": "self_service_path",
+        "issuable": true,
+        "locale": "zh-cn",
+        "track": "evening-guide",
+        "fallback": false,
+        "instructions": [
+          {
+            "step": "open",
+            "instruction": "按遥控器的字幕键。"
+          },
+          {
+            "step": "select",
+            "instruction": "用方向键选语言。"
+          },
+          {
+            "step": "confirm",
+            "instruction": "使用屏幕侧键确认语言。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "action": "find-caption-control-playbook",
+    "data": {
+      "shelf": "row-a-shelf",
+      "actor": "lead-reader",
+      "channel": "audience-help",
+      "query": {
+        "words": "字幕 语言 遥控器",
+        "venue": "dawn-studio",
+        "screen": "seat-row-a3",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "languages": [
+          "en"
+        ],
+        "firmware": 26
+      }
+    },
+    "expect": {
+      "decision": {
+        "state": "self_service_path",
+        "issuable": true,
+        "locale": "zh-cn",
+        "track": "evening-guide",
+        "fallback": false,
+        "instructions": [
+          {
+            "step": "open",
+            "instruction": "按遥控器的字幕键。"
+          },
+          {
+            "step": "select",
+            "instruction": "用方向键选语言。"
+          },
+          {
+            "step": "confirm",
+            "instruction": "使用屏幕侧键确认语言。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "action": "find-caption-control-playbook",
+    "data": {
+      "shelf": "row-a-shelf",
+      "actor": "lead-reader",
+      "channel": "audience-help",
+      "query": {
+        "words": "字幕 语言 遥控器",
+        "venue": "dawn-studio",
+        "screen": "seat-row-a4",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "languages": [
+          "en"
+        ],
+        "firmware": 26
+      }
+    },
+    "expect": {
+      "decision": {
+        "state": "self_service_path",
+        "issuable": true,
+        "locale": "zh-cn",
+        "track": "evening-guide",
+        "fallback": false,
+        "instructions": [
+          {
+            "step": "open",
+            "instruction": "按遥控器的字幕键。"
+          },
+          {
+            "step": "select",
+            "instruction": "用方向键选语言。"
+          },
+          {
+            "step": "confirm",
+            "instruction": "使用屏幕侧键确认语言。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "action": "issue-evidence-copy",
+    "data": {
+      "file": "row-a-question",
+      "actor": "lead-reader",
+      "copy": "row-a-receipt"
+    },
+    "error": 410
+  },
+  {
+    "action": "publish-caption-guide-layouts",
+    "data": {
+      "shelf": "row-a-shelf",
+      "edition": "correction-yi",
+      "expected_generation": 1
+    },
+    "error": 409
+  },
+  {
+    "action": "open-evidence-shelf",
+    "data": {
+      "shelf": "row-b-shelf",
+      "clock": 10
+    },
+    "expect": {
+      "clock": 10
+    }
+  },
+  {
+    "action": "register-audience",
+    "data": {
+      "shelf": "row-b-shelf",
+      "actor": "lead-reader",
+      "expected_epoch": 0,
+      "expires": 80,
+      "role": "editor",
+      "channels": [
+        "audience-help"
+      ],
+      "scopes": [
+        "published"
+      ],
+      "sponsor": "none"
+    },
+    "expect": {
+      "epoch": 1
+    }
+  },
+  {
+    "action": "stage-caption-guide-layouts",
+    "data": {
+      "shelf": "row-b-shelf",
+      "edition": "row-b-baseline",
+      "expected_generation": 0,
+      "rows": [
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "zh-open",
+          "record": {
+            "heading": "seat-row-b1-zh-cn-open",
+            "quotation": "按遥控器的字幕键。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-b1",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "open",
+            "instruction": "按遥控器的字幕键。",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "zh-select",
+          "record": {
+            "heading": "seat-row-b1-zh-cn-select",
+            "quotation": "用方向键选语言。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-b1",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "select",
+            "instruction": "用方向键选语言。",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "zh-confirm",
+          "record": {
+            "heading": "seat-row-b1-zh-cn-confirm",
+            "quotation": "按中间确认键保存。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-b1",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "confirm",
+            "instruction": "按中间确认键保存。",
+            "track": "evening-guide"
+          }
+        }
+      ]
+    },
+    "expect": {
+      "accepted": 3,
+      "rejected": []
+    }
+  },
+  {
+    "action": "publish-caption-guide-layouts",
+    "data": {
+      "shelf": "row-b-shelf",
+      "edition": "row-b-baseline",
+      "expected_generation": 0
+    },
+    "expect": {
+      "generation": 1
+    }
+  },
+  {
+    "action": "open-caption-layout-file",
+    "data": {
+      "shelf": "row-b-shelf",
+      "actor": "lead-reader",
+      "channel": "audience-help",
+      "query": {
+        "words": "字幕 语言 遥控器",
+        "venue": "dawn-studio",
+        "screen": "seat-row-b1",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "languages": [
+          "en"
+        ],
+        "firmware": 26
+      },
+      "file": "row-b-question"
+    },
+    "expect": {
+      "turn": 1,
+      "decision": {
+        "state": "self_service_path",
+        "issuable": true,
+        "locale": "zh-cn",
+        "track": "evening-guide",
+        "fallback": false,
+        "instructions": [
+          {
+            "step": "open",
+            "instruction": "按遥控器的字幕键。"
+          },
+          {
+            "step": "select",
+            "instruction": "用方向键选语言。"
+          },
+          {
+            "step": "confirm",
+            "instruction": "按中间确认键保存。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "action": "prepare-evidence-copy",
+    "data": {
+      "file": "row-b-question",
+      "actor": "lead-reader",
+      "copy": "row-b-receipt",
+      "turn": 1
+    },
+    "expect": {
+      "status": "pending"
+    }
+  },
+  {
+    "action": "issue-evidence-copy",
+    "data": {
+      "file": "row-b-question",
+      "actor": "lead-reader",
+      "copy": "row-b-receipt"
+    },
+    "expect": {
+      "status": "issued"
+    }
+  },
+  {
+    "action": "stage-caption-guide-layouts",
+    "data": {
+      "shelf": "row-b-shelf",
+      "edition": "row-b-conflict",
+      "expected_generation": 1,
+      "rows": [
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "slip-side-key",
+          "record": {
+            "heading": "seat-row-b1-zh-cn-confirm",
+            "quotation": "使用屏幕侧键确认语言。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-b1",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "confirm",
+            "instruction": "使用屏幕侧键确认语言。",
+            "track": "evening-guide"
+          }
+        },
+        {
+          "operation": "upsert",
+          "scope": "published",
+          "starts": 10,
+          "until": 100,
+          "document": "slip-remote-key",
+          "record": {
+            "heading": "seat-row-b1-zh-cn-confirm",
+            "quotation": "按中间确认键保存。",
+            "venue": "dawn-studio",
+            "screen": "seat-row-b1",
+            "control": "remote",
+            "stage": "changing-language",
+            "locale": "zh-cn",
+            "phase": [
+              20,
+              45
+            ],
+            "step": "confirm",
+            "instruction": "按中间确认键保存。",
+            "track": "evening-guide"
+          }
+        }
+      ]
+    },
+    "expect": {
+      "accepted": 2,
+      "rejected": []
+    }
+  },
+  {
+    "action": "publish-caption-guide-layouts",
+    "data": {
+      "shelf": "row-b-shelf",
+      "edition": "row-b-conflict",
+      "expected_generation": 1
+    },
+    "expect": {
+      "generation": 2
+    }
+  },
+  {
+    "action": "find-caption-control-playbook",
+    "data": {
+      "shelf": "row-b-shelf",
+      "actor": "lead-reader",
+      "channel": "audience-help",
+      "query": {
+        "words": "字幕 语言 遥控器",
+        "venue": "dawn-studio",
+        "screen": "seat-row-b1",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "languages": [
+          "en"
+        ],
+        "firmware": 26
+      }
+    },
+    "expect": {
+      "decision": {
+        "state": "layout_steps_conflict",
+        "issuable": false,
+        "locale": "zh-cn",
+        "conflicts": [
+          "confirm"
+        ]
+      }
+    }
+  },
+  {
+    "action": "prepare-evidence-copy",
+    "data": {
+      "file": "row-b-question",
+      "actor": "lead-reader",
+      "copy": "row-b-receipt",
+      "turn": 1
+    },
+    "error": 409
+  },
+  {
+    "action": "issue-evidence-copy",
+    "data": {
+      "file": "row-b-question",
+      "actor": "lead-reader",
+      "copy": "row-b-receipt"
+    },
+    "error": 410
+  }
+]

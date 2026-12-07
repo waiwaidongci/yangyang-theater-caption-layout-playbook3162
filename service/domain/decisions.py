@@ -100,7 +100,11 @@ def relevance(question, row, clock):
         return None
     if row["locale"] not in [question["locale"], *question["languages"]]:
         return None
-    return (1000 if row["control"] == question["control"] else 0) + 200 - (row["phase"][1] - row["phase"][0])
+    # Device-specific notes always outrank generic control notes; among notes for
+    # the same control, the narrower firmware window is the more specific guidance
+    # (DOMAIN rule). Phase windows are at most 200 wide, so 201 - width stays positive
+    # while the control bonus remains the dominant term.
+    return (1000 if row["control"] == question["control"] else 0) + 201 - (row["phase"][1] - row["phase"][0])
 
 
 def _guide(question, pool, track, locale):

@@ -64,3 +64,54 @@ class CaptionControlTests(EvidenceCase):
         result = self.find()["decision"]
         self.assertEqual(result["state"], "layout_guide_incomplete")
         self.assertEqual(result["missing"], ["confirm"])
+
+    def test_narrower_firmware_window_outranks_broad_same_step_note(self):
+        self.seed()
+        basis = self.sample["initial"]["rows"][2]
+        self.patch("broad-window-edition", [
+            basis | {"document": "broad-confirm", "record": basis["record"] | {"phase": [20, 90],
+                                                                                "instruction": "宽区间确认。"}}])
+        self.patch("narrow-window-edition", [
+            basis | {"document": "narrow-confirm", "record": basis["record"] | {"phase": [20, 30],
+                                                                                 "instruction": "窄区间确认。"}}])
+        current = self.find()["decision"]
+        self.assertEqual(current["state"], "self_service_path")
+        self.assertEqual(current["instructions"][-1]["instruction"], "窄区间确认。")
+
+    def test_missing_preferred_step_switches_whole_row_to_one_backup_language(self):
+        self.seed()
+        # A complete English fallback guide for the same question.
+        for offset, step in enumerate(("open", "select", "confirm")):
+            basis = self.sample["initial"]["rows"][offset]
+            self.amend(f"en-{step}", {"locale": "en", "instruction": f"English {step}."}, source_index=offset)
+        request = self.sample["request"]
+        # Remove the preferred-locale confirm step: the guide must fall back wholesale.
+        self.patch("drop-preferred-confirm", [{"operation": "remove", "document": "bulletin-3"}])
+        decision = self.call("find-caption-control-playbook", request)["decision"]
+        self.assertEqual(decision["state"], "self_service_path")
+        self.assertTrue(decision["issuable"])
+        self.assertEqual(decision["locale"], "en")
+        self.assertTrue(decision["fallback"])
+        self.assertEqual(len(decision["instructions"]), 3)
+        self.assertTrue(all("English" in item["instruction"] for item in decision["instructions"]))
+
+    def test_preferred_locale_step_conflict_holds_card_even_with_full_fallback(self):
+        self.seed()
+        # A complete English fallback guide for the same question.
+        for offset, step in enumerate(("open", "select", "confirm")):
+            basis = self.sample["initial"]["rows"][offset]
+            self.amend(f"en-{step}", {"locale": "en", "instruction": f"English {step}."}, source_index=offset)
+        request = self.sample["request"] | {"query": self.sample["request"]["query"]}
+        before = self.call("find-caption-control-playbook", request)["decision"]
+        self.assertEqual(before["state"], "self_service_path")
+        self.assertEqual(before["locale"], "zh-cn")
+        # Two distinct equal-precision preferred-locale corrections for one step.
+        basis = self.sample["initial"]["rows"][2]
+        slip_a = basis | {"document": "slip-a", "record": basis["record"] | {"instruction": "确认键甲版。"}}
+        slip_b = basis | {"document": "slip-b", "record": basis["record"] | {"instruction": "确认键乙版。"}}
+        self.patch("double-correction", [slip_a, slip_b])
+        decision = self.call("find-caption-control-playbook", request)["decision"]
+        self.assertEqual(decision["state"], "layout_steps_conflict")
+        self.assertFalse(decision["issuable"])
+        self.assertEqual(decision["locale"], "zh-cn")
+        self.assertEqual(decision["conflicts"], ["confirm"])
